@@ -8,12 +8,3 @@ J6,6,-1"""
 
 with open("jobs.csv", "w") as f:
     f.write(data)
-
-
-data = """job_id, arrival, duration
-J1, 0, 0
-J2, 1, 4
-
-"""
-with open("job.csv", "w") as f:
-    f.write(data)

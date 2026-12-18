@@ -1,0 +1,5 @@
+rule,machines,avg_wait,max_wait,utilization
+FIFO,1,2.5,4,1.0
+FIFO,2,0.25,1,0.71
+SPT,1,1.75,6,1.0
+SPT,2,0.25,1,0.71
