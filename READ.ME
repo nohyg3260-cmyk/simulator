@@ -18,12 +18,12 @@ python test_simulator.py #테스트 실행
 """
 
 ## 4. 결과
-| rule | machines | avg_wait | max_wait | utilization
+| rule | machines | avg_wait | max_wait | utilization |
 |---|---|---|---|---|
-| FIFO | 1 | 2.5 | 4 | 1.0
-| FIFO | 2 | 0.25 | 1 | 0.71
-| SPT | 1 | 1.75 | 6 | 1.0
-| SPT | 2 | 0.25 | 1 | 0.71
+| FIFO | 1 | 2.5 | 4 | 1.0 |
+| FIFO | 2 | 0.25 | 1 | 0.71 |
+| SPT | 1 | 1.75 | 6 | 1.0 |
+| SPT | 2 | 0.25 | 1 | 0.71 |
 
 ## 5. 발견한 것
 - SPT 방식은 FIFO 방식에 비해 평균 대기시간이 짧고 최대 대기시간이 길다. SPT는 평균 대기를 30% 줄였지만 J2는 짧은 작업에 계속 밀려 6분을 기다렸다.
